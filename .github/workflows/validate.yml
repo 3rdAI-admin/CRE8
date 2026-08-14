@@ -31,7 +31,8 @@ jobs:
       - name: Check setup scripts
         run: |
           echo "=== Checking Setup Scripts ==="
-          for script in SETUP.sh SETUP-VSCODE.sh SETUP-CLAUDE.sh SETUP-CURSOR.sh create-project.sh; do
+          # Only scripts that ship in-repo (SETUP-VSCODE/CLAUDE/CURSOR were removed).
+          for script in SETUP.sh create-project.sh; do
             if [ -f "$script" ]; then
               if [ -x "$script" ]; then
                 echo "✓ $script is executable"
