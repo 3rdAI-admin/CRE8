@@ -27,7 +27,10 @@
   },
   "overrides": {
     "@modelcontextprotocol/sdk": "^1.26.0",
-    "wrangler": "^4.59.1"
+    "wrangler": "^4.59.1",
+    "ws": "^8.21.0",
+    "undici": "^7.29.0",
+    "vitest": "^3.2.6"
   },
   "devDependencies": {
     "@cloudflare/vitest-pool-workers": "^0.8.53",
@@ -35,7 +38,7 @@
     "prettier": "^3.6.2",
     "typescript": "^5.8.3",
     "vi-fetch": "^0.8.0",
-    "vitest": "^3.2.4",
+    "vitest": "^3.2.6",
     "wrangler": "^4.59.1"
   }
 }
